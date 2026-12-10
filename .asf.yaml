@@ -23,8 +23,6 @@ github:
 
   rulesets:
     # asf-site serves https://druid.apache.org/ and asf-staging serves the staging site.
-    # Raw syntax, because asfyaml cannot resolve the root team slug (403 on get-team-by-name).
-    # actor_id 118420 is the root team.
     - name: "Default Branch Protection"
       target: branch
       enforcement: active
@@ -35,7 +33,7 @@ github:
             - "refs/heads/asf-staging"
           exclude: []
       bypass_actors:
-        - actor_id: 118420
+        - actor_id: 118420 # root
           actor_type: Team
           bypass_mode: always
       rules:
