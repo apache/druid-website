@@ -28,7 +28,7 @@ Used by
 const Releases = [
   {
     version: "39.0.0",
-    date: "Nov 6 2026"
+    date: "Nov 19 2026"
   },
   {
     version: "38.0.0",
